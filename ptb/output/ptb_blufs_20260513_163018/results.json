@@ -1,0 +1,92 @@
+[
+  {
+    "country_code": "BFA",
+    "country_name": "Burkina Faso",
+    "month": 12,
+    "year": 2025,
+    "forecast_data": {
+      "probability": 0.931,
+      "probability_percent": "93.1%",
+      "predicted_fatalities": "42.1",
+      "risk_category": "Probable conflict",
+      "historical_avg": "172.4",
+      "trend_desc": "relatively stable",
+      "covariate_desc": "infant mortality is higher than average; military executive power is much higher than average"
+    },
+    "success": true,
+    "output": "In December 2025, Burkina Faso has a 93.1% probability of experiencing at least 25 battle deaths, with a forecast of 42.1 battle deaths on average. This places the country in the Probable conflict category, with comparable countries including Congo, DRC, and Mali. The primary reason for this forecast is Burkina Faso's recent history of violence, which has been relatively stable but at a high level, though the forecast is lower than the historical average of 172.4 fatalities. While the time trend is the main driver, Burkina Faso also has risk factors that are higher than average, particularly in infant mortality and military executive power, which marginally contribute to the elevated forecast of violence.",
+    "error": null
+  },
+  {
+    "country_code": "BFA",
+    "country_name": "Burkina Faso",
+    "month": 3,
+    "year": 2026,
+    "forecast_data": {
+      "probability": 0.87,
+      "probability_percent": "87.0%",
+      "predicted_fatalities": "37.2",
+      "risk_category": "Probable conflict",
+      "historical_avg": "172.4",
+      "trend_desc": "relatively stable",
+      "covariate_desc": "infant mortality is higher than average; military executive power is much higher than average"
+    },
+    "success": true,
+    "output": "In March 2026, Burkina Faso has an 87.0% probability of experiencing at least 25 battle deaths, with a forecast of 37.2 battle deaths on average. This places the country in the Probable conflict category, with comparable countries including Yemen, Congo, and the DRC. The primary reason for this forecast is Burkina Faso's recent history of violence, which has been relatively stable but at a high level. The predicted fatalities are lower than the historical average of 172.4, indicating a slight decrease in violence compared to past trends. While Burkina Faso's risk factors, such as higher-than-average infant mortality and much higher-than-average military executive power, contribute marginally to the forecast, the time trend remains the dominant driver of the prediction. These risk factors nudge the forecast upward but do not significantly alter the overall expectation based on historical violence.",
+    "error": null
+  },
+  {
+    "country_code": "BFA",
+    "country_name": "Burkina Faso",
+    "month": 9,
+    "year": 2026,
+    "forecast_data": {
+      "probability": 0.699,
+      "probability_percent": "69.9%",
+      "predicted_fatalities": "29.8",
+      "risk_category": "Probable conflict",
+      "historical_avg": "172.4",
+      "trend_desc": "relatively stable",
+      "covariate_desc": "infant mortality is higher than average; military executive power is much higher than average"
+    },
+    "success": true,
+    "output": "In September 2026, Burkina Faso has a 69.9% probability of experiencing at least 25 battle deaths, with a forecast of 29.8 battle deaths on average. This places the country in the Probable conflict category, with comparable countries including Yemen, Congo, and the DRC. The primary reason for this forecast is Burkina Faso's recent history of violence, which has been relatively stable but significantly higher than the predicted level. The forecast is lower than the historical average of 172.4 fatalities, reflecting a slight decrease in expected violence. While Burkina Faso's risk factors, including higher-than-average infant mortality and much higher-than-average military executive power, contribute to an elevated risk, their impact is marginal compared to the strong influence of the historical time trend.",
+    "error": null
+  },
+  {
+    "country_code": "CMR",
+    "country_name": "Cameroon",
+    "month": 12,
+    "year": 2025,
+    "forecast_data": {
+      "probability": 0.211,
+      "probability_percent": "21.1%",
+      "predicted_fatalities": "19.4",
+      "risk_category": "Improbable conflict",
+      "historical_avg": "32.4",
+      "trend_desc": "relatively stable",
+      "covariate_desc": "infant mortality is higher than average; military executive power is much higher than average"
+    },
+    "success": true,
+    "output": "In December 2025, Cameroon has a 21.1% probability of experiencing at least 25 battle deaths, with a forecast of 19.4 battle deaths on average. This places Cameroon in the category of Improbable conflict, though it is at the higher end of this category, with comparable countries including the Central African Republic and Benin. The primary reason for this forecast is Cameroon's relatively stable historical trend of violence, which has been lower than its historical average in recent years. The forecast aligns with this recent trend, predicting a lower level of violence compared to the historical average. While Cameroon has risk factors that are higher than average, particularly in infant mortality and military executive power, these factors only marginally increase the forecast of violence, as the time trend remains the dominant driver.",
+    "error": null
+  },
+  {
+    "country_code": "CMR",
+    "country_name": "Cameroon",
+    "month": 3,
+    "year": 2026,
+    "forecast_data": {
+      "probability": 0.134,
+      "probability_percent": "13.4%",
+      "predicted_fatalities": "17.3",
+      "risk_category": "Improbable conflict",
+      "historical_avg": "32.4",
+      "trend_desc": "relatively stable",
+      "covariate_desc": "infant mortality is higher than average; military executive power is much higher than average"
+    },
+    "success": true,
+    "output": "In March 2026, Cameroon has a 13.4% probability of experiencing at least 25 battle deaths, with a forecast of 17.3 battle deaths on average. This places Cameroon in the category of Improbable conflict, though it is at the higher end of this category, with comparable countries including the Central African Republic and Benin. The primary reason for this forecast is Cameroon's relatively stable history of violence, which has been lower than its historical average in recent years. The forecast aligns with this trend, predicting a lower level of violence compared to the historical average of 32.4 fatalities. While Cameroon has higher than average risk factors, particularly in infant mortality and military executive power, these factors only marginally increase the forecast of violence, as the time trend remains the dominant driver.",
+    "error": null
+  }
+]
